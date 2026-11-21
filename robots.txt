@@ -1,4 +1,7 @@
 User-agent: *
+Disallow: /wedding/
+Disallow: /wedding$
+Disallow: /wedding?
 Allow: /
 Sitemap: https://prisq.github.io/sitemap-index.xml
 Host: https://prisq.github.io
